@@ -29,8 +29,8 @@ jobs:
           distribution: temurin
           java-version: ${{ env.JAVA_VERSION }}
 
-      - name: Install Android SDK
-        uses: android-actions/setup-android@v3
+      
+        
 
       - name: Install dependencies and create Android project
         run: |
